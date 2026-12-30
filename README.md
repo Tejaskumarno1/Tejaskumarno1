@@ -1,10 +1,14 @@
-# Hi, I'm Boddu Tejas Kumar 👋
+# Boddu Tejas Kumar
 
-**Full-stack developer intern · B.Tech Computer Science & Engineering, 2027**
+## My engineering contributions
 
-I build software that connects practical problems with thoughtful engineering, from AI-powered productivity tools and recruitment workflows to cross-platform input systems.
+**2,170 GitHub contributions in the last year** · as of December 30, 2026
 
-Currently working as a Full-Stack Developer Intern at Agile Digest, while pursuing my B.Tech at SR University. I'm interested in graduate software engineering, full-stack and AI product engineering roles in India.
+[View my contribution activity](https://github.com/Tejaskumarno1#js-contribution-activity) · [Explore my repositories](https://github.com/Tejaskumarno1?tab=repositories)
+
+**Full-stack developer intern at Agile Digest · B.Tech CSE, SR University (2027)**
+
+Building AI-powered applications, developer tools and cross-platform software. Open to full-time graduate software engineering opportunities from June/July 2027.
 
 [Portfolio](https://boddutejaskumar.vercel.app/) · [LinkedIn](https://in.linkedin.com/in/boddu-tejas-kumar) · [LeetCode](https://leetcode.com/u/Tejas_Kumar_Boddu/)
 
@@ -33,4 +37,3 @@ Currently working as a Full-Stack Developer Intern at Agile Digest, while pursui
 - AVISHKAAR Season 3 National Phase 2 qualifier
 - AWS Academy Cloud Foundations and Google Data Analytics Professional Certificate
 
-**Open to full-time graduate software engineering opportunities from June/July 2027.**\n
